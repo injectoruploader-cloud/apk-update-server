@@ -1,0 +1,38 @@
+[build]
+  publish = "."
+
+# Keep the exact same URLs the AndLua client + old docs already use, by
+# proxying them through to the Supabase Edge Functions.
+# Project ref: ruwifqwqibpvlgdhtgrl
+#
+# NOTE: the actual deployed function slugs are "clever-function" (this is
+# the update-api logic) and "swift-action" (this is the download logic) —
+# Supabase auto-generated these names and they can't be renamed after
+# deploy, only their dashboard display label can. If you ever redeploy
+# these functions under their real names (update-api / download), update
+# the URLs below to match.
+
+[[redirects]]
+  from = "/api/update.php"
+  to = "https://ruwifqwqibpvlgdhtgrl.functions.supabase.co/clever-function"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/download.php"
+  to = "https://ruwifqwqibpvlgdhtgrl.functions.supabase.co/swift-action"
+  status = 200
+  force = true
+
+# Nice-to-have clean aliases too, same targets.
+[[redirects]]
+  from = "/api/update"
+  to = "https://ruwifqwqibpvlgdhtgrl.functions.supabase.co/clever-function"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/download"
+  to = "https://ruwifqwqibpvlgdhtgrl.functions.supabase.co/swift-action"
+  status = 200
+  force = true
