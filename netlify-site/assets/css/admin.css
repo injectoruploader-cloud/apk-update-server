@@ -1,0 +1,30 @@
+body {
+  background-color: #f4f6f9;
+}
+.navbar-brand {
+  font-weight: 600;
+}
+.card {
+  border: none;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  border-radius: 10px;
+}
+.table thead {
+  background-color: #f1f3f5;
+}
+code {
+  word-break: break-all;
+}
+
+/* Dark admin theme toggle support (add class "dark" to <body> to enable) */
+body.dark {
+  background-color: #12161c;
+  color: #e6e6e6;
+}
+body.dark .card {
+  background-color: #1b212b;
+  color: #e6e6e6;
+}
+body.dark .table {
+  color: #e6e6e6;
+}
